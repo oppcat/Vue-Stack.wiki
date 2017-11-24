@@ -1,4 +1,4 @@
-<!-- 内容分发
+
 可以利用组件，把较大的HTML分解为一个个组件。比如常见的论坛首页的HTML可能是这样的：
 <div class="wrapper">
     <div class="navigator">navigatior ..</div>
@@ -20,8 +20,8 @@
 
 var topics = {
     template : `<div class="topics">topics</div>`
-} -->
-<!-- <script src="https://unpkg.com/vue/dist/vue.js"></script>
+} 
+ <script src="https://unpkg.com/vue/dist/vue.js"></script>
 <div id="app">
     <wrapper>
         <navi></navi>
