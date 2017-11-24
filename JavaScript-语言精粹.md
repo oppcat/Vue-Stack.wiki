@@ -1,5 +1,4 @@
-浏览器
-http://www.ruanyifeng.com/blog/2016/04/cors.html
+
 
 
 Function.prototype.method  = function(name,func)
